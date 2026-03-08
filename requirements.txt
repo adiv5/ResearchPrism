@@ -1,0 +1,31 @@
+# Core UI
+PyQt5>=5.15.0
+
+# PDF handling
+pymupdf>=1.23.0
+pypdf>=4.0.0
+
+# Gemini (cloud backend)
+google-genai>=1.0.0
+
+# Local model backends — install what you need:
+
+# Option A: HuggingFace Transformers (recommended for 20GB GPU)
+# Supports Qwen2.5-14B-Instruct (Gemini Flash quality locally)
+transformers>=4.40.0
+accelerate>=0.27.0
+# For 4-bit quantization (required for 14B on 16GB VRAM):
+bitsandbytes>=0.41.0
+# Model download helper:
+huggingface_hub>=0.20.0
+
+# Option B: llama-cpp-python (GGUF models, no transformers needed)
+# CPU:  pip install llama-cpp-python
+# GPU:  CMAKE_ARGS='-DGGML_CUDA=on' pip install llama-cpp-python --force-reinstall
+# llama-cpp-python>=0.2.0
+
+# PyTorch — install the CUDA version for your system:
+# https://pytorch.org/get-started/locally/
+# Example (CUDA 12.1):
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
