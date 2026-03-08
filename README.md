@@ -1,6 +1,6 @@
-# 🔬 PaperLens
+# 🔬 ResearchPrism
 
-**PaperLens** is a desktop PaperLens that lets you have deep, cited conversations with any academic PDF — and automatically builds an interactive knowledge layer on top of it: figures, equations, citation graphs, and on-demand code generation.
+**ResearchPrism** is a desktop ResearchPrism that lets you have deep, cited conversations with any academic PDF — and automatically builds an interactive knowledge layer on top of it: figures, equations, citation graphs, and on-demand code generation.
 
 Built with PyQt5 and powered by a multi-backend AI cascade (Gemini → local HuggingFace).
 
@@ -29,7 +29,7 @@ Built with PyQt5 and powered by a multi-backend AI cascade (Gemini → local Hug
 - **GitHub detection** — auto-detects any official repo URL mentioned in the paper and links it to map it against the paper
 
 ### 🤖 Multi-Backend AI with Auto-Cascade
-PaperLens automatically cascades through backends when quota is exhausted or a key is unavailable:
+ResearchPrism automatically cascades through backends when quota is exhausted or a key is unavailable:
 
 ```
 Gemini (cloud) → HuggingFace (Local - eg. DeepSeek-R1-Distill-Qwen-14B)
@@ -53,7 +53,7 @@ All backends support streaming. The active model badge in the UI updates live wh
 
 ## 🖥️ Screenshots
 
-> ![PaperLens Demo](assets/demo.png)
+> ![ResearchPrism Demo](assets/demo.png)
 
 ---
 
@@ -67,8 +67,8 @@ All backends support streaming. The active model badge in the UI updates live wh
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/your-username/paperlens.git
-cd paperlens
+git clone https://github.com/your-username/ResearchPrism.git
+cd ResearchPrism
 ```
 
 ### 2. Install dependencies
@@ -117,7 +117,7 @@ python main.py
 ## 🗂️ Project Structure
 
 ```
-paperlens/
+ResearchPrism/
 ├── main.py                      # Entry point
 ├── requirements.txt
 ├── README.md
